@@ -1,4 +1,4 @@
-# CIB - Algee Octopus
+# CIB - Algee Octopus (Abdopus Aculeatus)
 
 <div align="center">
 
